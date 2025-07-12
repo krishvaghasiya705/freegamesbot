@@ -15,5 +15,6 @@
     "node-cron": "^4.2.1"
   },
   "devDependencies": {},
-  "description": ""
+  "description": "",
+  "type": "module"
 }
